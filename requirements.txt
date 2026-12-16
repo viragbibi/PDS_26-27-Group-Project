@@ -1,0 +1,10 @@
+# PACKAGE VERSIONS USED TO RUN PARTS 2-4 (PART 1 USES pandas / numpy / matplotlib ONLY)
+pandas==3.0.5
+numpy==2.5.3
+matplotlib==3.11.2
+seaborn==0.13.2
+scipy==1.18.1
+scikit-learn==1.10.0
+plotly==7.2.0
+requests==2.34.2
+beautifulsoup4==4.15.0

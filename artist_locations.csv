@@ -1,0 +1,501 @@
+Artist Name,wiki_title,wiki_url,location_source,location,location_page,lat,lon,Artist ID
+Drake,Drake (musician),https://en.wikipedia.org/wiki/Drake_(musician),Born,"Toronto, Ontario, Canada",Toronto,43.6525,-79.38167,0
+Taylor Swift,Taylor Swift,https://en.wikipedia.org/wiki/Taylor_Swift,Born,"West Reading, Pennsylvania, US","West Reading, Pennsylvania",40.33417,-75.94667,1
+Bad Bunny,Bad Bunny,https://en.wikipedia.org/wiki/Bad_Bunny,Born,"Bayamón, Puerto Rico","Bayamón, Puerto Rico",18.38,-66.16333,2
+The Weeknd,The Weeknd,https://en.wikipedia.org/wiki/The_Weeknd,Born,"Metropolitan Toronto, Ontario, Canada",Metropolitan Toronto,43.7072,-79.3805,3
+Justin Bieber,Justin Bieber,https://en.wikipedia.org/wiki/Justin_Bieber,Born,"London, Ontario, Canada","London, Ontario",42.985,-81.24528,4
+Ariana Grande,Ariana Grande,https://en.wikipedia.org/wiki/Ariana_Grande,Born,"Boca Raton, Florida, U.S.","Boca Raton, Florida",26.37778,-80.11389,5
+Travis Scott,Travis Scott,https://en.wikipedia.org/wiki/Travis_Scott,Born,"Houston, Texas, U.S.",Houston,29.75667,-95.36528,6
+Kanye West,Kanye West,https://en.wikipedia.org/wiki/Kanye_West,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,7
+Ed Sheeran,Ed Sheeran,https://en.wikipedia.org/wiki/Ed_Sheeran,Born,"Halifax, West Yorkshire, England","Halifax, West Yorkshire",53.725,-1.863,8
+Eminem,Eminem,https://en.wikipedia.org/wiki/Eminem,Born,"St. Joseph, Missouri, U.S.","St. Joseph, Missouri",39.75806,-94.83667,9
+Rihanna,Rihanna,https://en.wikipedia.org/wiki/Rihanna,Born,"Saint Michael, Barbados","Saint Michael, Barbados",13.11806,-59.60306,10
+Billie Eilish,Billie Eilish,https://en.wikipedia.org/wiki/Billie_Eilish,Born,"Los Angeles, California, US",Los Angeles,34.05,-118.25,11
+Bruno Mars,Bruno Mars,https://en.wikipedia.org/wiki/Bruno_Mars,Born,"Honolulu, Hawaii, U.S.",Honolulu,21.3,-157.85,12
+Kendrick Lamar,Kendrick Lamar,https://en.wikipedia.org/wiki/Kendrick_Lamar,Born,"Compton, California, U.S.","Compton, California",33.89667,-118.225,13
+Post Malone,Post Malone,https://en.wikipedia.org/wiki/Post_Malone,Born,"Syracuse, New York, U.S.","Syracuse, New York",43.04694,-76.14444,14
+J Balvin,J Balvin,https://en.wikipedia.org/wiki/J_Balvin,Born,"Medellín, Antioquia, Colombia",Medellín,6.23083,-75.59056,15
+Future,Future (rapper),https://en.wikipedia.org/wiki/Future_(musician),Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,16
+BTS,BTS,https://en.wikipedia.org/wiki/BTS,Origin,"Seoul, South Korea",Seoul,37.56,126.99,17
+Ozuna,Ozuna,https://en.wikipedia.org/wiki/Ozuna,Born,"San Juan, Puerto Rico","San Juan, Puerto Rico",18.40639,-66.06389,18
+Coldplay,Coldplay,https://en.wikipedia.org/wiki/Coldplay,Origin,"London, England","London, England",51.50722,-0.1275,19
+Juice WRLD,Juice Wrld,https://en.wikipedia.org/wiki/Juice_WRLD,Born,"Chicago, Illinois, U.S.",Chicago,41.88194,-87.62778,20
+Chris Brown,Chris Brown,https://en.wikipedia.org/wiki/Chris_Brown,Born,"Tappahannock, Virginia, U.S.","Tappahannock, Virginia",37.92222,-76.86306,21
+Nicki Minaj,Nicki Minaj,https://en.wikipedia.org/wiki/Nicki_Minaj,Born,"Port of Spain, Trinidad and Tobago",Port of Spain,10.667,-61.517,22
+Lana Del Rey,Lana Del Rey,https://en.wikipedia.org/wiki/Lana_Del_Rey,Born,"Manhattan, New York, US","Manhattan, New York",40.7127,-74.0059,23
+David Guetta,David Guetta,https://en.wikipedia.org/wiki/David_Guetta,Born,"Paris, France",Paris,48.8567,2.3522,24
+Dua Lipa,Dua Lipa,https://en.wikipedia.org/wiki/Dua_Lipa,Born,"London, England",London,51.50722,-0.1275,25
+Daddy Yankee,Daddy Yankee,https://en.wikipedia.org/wiki/Daddy_Yankee,Born,"San Juan, Puerto Rico","San Juan, Puerto Rico",18.40639,-66.06389,26
+Rauw Alejandro,Rauw Alejandro,https://en.wikipedia.org/wiki/Rauw_Alejandro,Born,"San Juan, Puerto Rico","San Juan, Puerto Rico",18.40639,-66.06389,27
+Anuel AA,Anuel AA,https://en.wikipedia.org/wiki/Anuel_AA,Born,"Carolina, Puerto Rico","Carolina, Puerto Rico",18.40611,-65.96722,28
+XXXTENTACION,XXXTentacion,https://en.wikipedia.org/wiki/XXXTENTACION,Born,"Plantation, Florida, U.S.","Plantation, Florida",26.12444,-80.24944,29
+Imagine Dragons,Imagine Dragons,https://en.wikipedia.org/wiki/Imagine_Dragons,Origin,"Las Vegas, Nevada, U.S.",Las Vegas,36.16917,-115.14056,30
+Lil Wayne,Lil Wayne,https://en.wikipedia.org/wiki/Lil_Wayne,Born,"New Orleans, Louisiana, U.S.",New Orleans,29.9761,-90.0783,31
+21 Savage,21 Savage,https://en.wikipedia.org/wiki/21_Savage,Born,"Plaistow, London, England","Plaistow, Newham",51.5243,0.0245,32
+SZA,SZA,https://en.wikipedia.org/wiki/SZA,Born,"St. Louis, Missouri, US",St. Louis,38.62722,-90.19778,33
+Arijit Singh,Arijit Singh,https://en.wikipedia.org/wiki/Arijit_Singh,Born,"Jiaganj, West Bengal, India",Jiaganj Azimganj,24.23,88.27,34
+Lady Gaga,Lady Gaga,https://en.wikipedia.org/wiki/Lady_Gaga,Born,"New York City, US","New York City, US",40.7128,-74.0061,35
+KAROL G,Karol G,https://en.wikipedia.org/wiki/Karol_G,Born,"Medellín, Antioquia, Colombia",Medellín,6.23083,-75.59056,36
+Lil Baby,Lil Baby,https://en.wikipedia.org/wiki/Lil_Baby,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,37
+Maroon 5,Maroon 5,https://en.wikipedia.org/wiki/Maroon_5,Origin,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,38
+Khalid,Khalid (singer),https://en.wikipedia.org/wiki/Khalid_(musician),Born,"Fort Stewart, Georgia, U.S.","Fort Stewart, Georgia",31.88,-81.6075,39
+Beyoncé,Beyoncé,https://en.wikipedia.org/wiki/Beyonc%C3%A9,Born,"Houston, Texas, US",Houston,29.75667,-95.36528,40
+Maluma,Maluma,https://en.wikipedia.org/wiki/Maluma,Born,"Medellín, Antioquia, Colombia",Medellín,6.23083,-75.59056,41
+Feid,Feid,https://en.wikipedia.org/wiki/Feid,Born,"Medellín, Colombia",Medellín,6.23083,-75.59056,42
+Calvin Harris,Calvin Harris,https://en.wikipedia.org/wiki/Calvin_Harris,Born,"Dumfries, Scotland",Dumfries,55.07,-3.603,43
+Myke Towers,Myke Towers,https://en.wikipedia.org/wiki/Myke_Towers,Born,"Río Piedras, Puerto Rico","Río Piedras, Puerto Rico",18.39556,-66.04583,44
+Linkin Park,Linkin Park,https://en.wikipedia.org/wiki/Linkin_Park,Origin,"Agoura Hills, California, U.S.","Agoura Hills, California",34.15333,-118.76167,45
+Peso Pluma,Peso Pluma,https://en.wikipedia.org/wiki/Peso_Pluma,Born,"Zapopan, Jalisco, Mexico",Zapopan,20.717,-103.4,46
+J. Cole,J. Cole,https://en.wikipedia.org/wiki/J._Cole,Born,"Frankfurt, West Germany",Frankfurt,50.11056,8.68222,47
+Lil Uzi Vert,Lil Uzi Vert,https://en.wikipedia.org/wiki/Lil_Uzi_Vert,Born,"Philadelphia, Pennsylvania, US",Philadelphia,39.9528,-75.1636,48
+Sia,Sia,https://en.wikipedia.org/wiki/Sia,Born,"Adelaide, South Australia",Adelaide,-34.9275,138.6,49
+Doja Cat,Doja Cat,https://en.wikipedia.org/wiki/Doja_Cat,Born,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,50
+Shakira,Shakira,https://en.wikipedia.org/wiki/Shakira,Born,"Barranquilla, Atlántico, Colombia",Barranquilla,10.98333,-74.80194,51
+Morgan Wallen,Morgan Wallen,https://en.wikipedia.org/wiki/Morgan_Wallen,Born,"Sneedville, Tennessee, U.S.","Sneedville, Tennessee",36.53194,-83.21417,52
+Young Thug,Young Thug,https://en.wikipedia.org/wiki/Young_Thug,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,53
+Farruko,Farruko,https://en.wikipedia.org/wiki/Farruko,Born,"Bayamón, Puerto Rico","Bayamón, Puerto Rico",18.38,-66.16333,54
+Shawn Mendes,Shawn Mendes,https://en.wikipedia.org/wiki/Shawn_Mendes,Born,"Toronto, Ontario, Canada",Toronto,43.6525,-79.38167,55
+Harry Styles,Harry Styles,https://en.wikipedia.org/wiki/Harry_Styles,Born,"Redditch, Worcestershire, England",Redditch,52.3065,-1.9457,56
+Queen,Queen (band),https://en.wikipedia.org/wiki/Queen_(band),Origin,"London, England",London,51.50722,-0.1275,57
+Sam Smith,Sam Smith,https://en.wikipedia.org/wiki/Sam_Smith,Born,"London, England",London,51.50722,-0.1275,58
+One Direction,One Direction,https://en.wikipedia.org/wiki/One_Direction,Origin,"London, England",London,51.50722,-0.1275,59
+Metro Boomin,Metro Boomin,https://en.wikipedia.org/wiki/Metro_Boomin,Born,"St. Louis, Missouri, U.S.",St. Louis,38.62722,-90.19778,60
+Olivia Rodrigo,Olivia Rodrigo,https://en.wikipedia.org/wiki/Olivia_Rodrigo,Born,"Murrieta, California, U.S.","Murrieta, California",33.56944,-117.2025,61
+Adele,Adele,https://en.wikipedia.org/wiki/Adele,Born,"London, England","London, England",51.50722,-0.1275,62
+Pritam,Pritam Chakraborty,https://en.wikipedia.org/wiki/Pritam_(composer),Born,"Calcutta, West Bengal, India",Calcutta,22.5675,88.37,63
+Katy Perry,Katy Perry,https://en.wikipedia.org/wiki/Katy_Perry,Born,"Santa Barbara, California, U.S.","Santa Barbara, California",34.417,-119.7,64
+Gunna,Gunna (rapper),https://en.wikipedia.org/wiki/Gunna_(musician),Born,"College Park, Georgia, U.S.","College Park, Georgia",33.6175,-84.4675,65
+Arctic Monkeys,Arctic Monkeys,https://en.wikipedia.org/wiki/Arctic_Monkeys,Origin,"Sheffield, England",Sheffield,53.38083,-1.47028,66
+Fuerza Regida,Fuerza Regida,https://en.wikipedia.org/wiki/Fuerza_Regida,Origin,"San Bernardino, California, U.S.","San Bernardino, California",34.10417,-117.29222,67
+Junior H,Junior H,https://en.wikipedia.org/wiki/Junior_H,Born,"Cerano, Guanajuato, Mexico",Guanajuato,21.017,-101.267,68
+"Tyler, The Creator","Tyler, the Creator","https://en.wikipedia.org/wiki/Tyler,_The_Creator",Born,"Hawthorne, California, U.S.","Hawthorne, California",33.91722,-118.34861,69
+Selena Gomez,Selena Gomez,https://en.wikipedia.org/wiki/Selena_Gomez,Born,"Grand Prairie, Texas, US","Grand Prairie, Texas",32.71528,-96.96611,70
+Ty Dolla $ign,Ty Dolla Sign,https://en.wikipedia.org/wiki/Ty_Dolla_$ign,Born,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,71
+The Beatles,The Beatles,https://en.wikipedia.org/wiki/The_Beatles,Origin,"Liverpool, England",Liverpool,53.4072,-2.9917,72
+Pitbull,Pitbull (rapper),https://en.wikipedia.org/wiki/Pitbull_(musician),Born,"Miami, Florida, U.S.","Miami, Florida",25.77417,-80.19361,73
+Nicky Jam,Nicky Jam,https://en.wikipedia.org/wiki/Nicky_Jam,Born,"Lawrence, Massachusetts, U.S.","Lawrence, Massachusetts",42.70694,-71.16361,74
+Playboi Carti,Playboi Carti,https://en.wikipedia.org/wiki/Playboi_Carti,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,75
+Halsey,Halsey (singer),https://en.wikipedia.org/wiki/Halsey_(singer),Born,"Edison, New Jersey, US","Edison, New Jersey",40.5274,-74.3933,76
+Wiz Khalifa,Wiz Khalifa,https://en.wikipedia.org/wiki/Wiz_Khalifa,Born,"Minot, North Dakota, U.S.","Minot, North Dakota",48.2376139,-101.2790056,77
+Michael Jackson,Michael Jackson,https://en.wikipedia.org/wiki/Michael_Jackson,Born,"Gary, Indiana, US","Gary, Indiana",41.59056,-87.34694,78
+Sabrina Carpenter,Sabrina Carpenter,https://en.wikipedia.org/wiki/Sabrina_Carpenter,Born,"Quakertown, Pennsylvania, US","Quakertown, Pennsylvania",40.44056,-75.34056,79
+Frank Ocean,Frank Ocean,https://en.wikipedia.org/wiki/Frank_Ocean,Born,"Long Beach, California, U.S.","Long Beach, California",33.76833,-118.19556,80
+Die drei ???,,,,,,,,81
+JAŸ-Z,Jay-Z,https://en.wikipedia.org/wiki/JA%C5%B8-Z,Born,"New York City, U.S.","New York City, U.S.",40.7128,-74.0061,82
+A$AP Rocky,ASAP Rocky,https://en.wikipedia.org/wiki/A$AP_Rocky,Born,"New York City, U.S.",New York City,40.7128,-74.0061,83
+Miley Cyrus,Miley Cyrus,https://en.wikipedia.org/wiki/Miley_Cyrus,Born,"Franklin, Tennessee, U.S.","Franklin, Tennessee",35.92917,-86.8575,84
+The Chainsmokers,The Chainsmokers,https://en.wikipedia.org/wiki/The_Chainsmokers,Origin,"New York City, U.S.",New York City,40.7128,-74.0061,85
+Marshmello,Marshmello,https://en.wikipedia.org/wiki/Marshmello,Born,"Philadelphia, Pennsylvania, U.S.",Philadelphia,39.9528,-75.1636,86
+Cardi B,Cardi B,https://en.wikipedia.org/wiki/Cardi_B,Born,"New York City, U.S.",New York City,40.7128,-74.0061,87
+Twenty One Pilots,Twenty One Pilots,https://en.wikipedia.org/wiki/Twenty_One_Pilots,Origin,"Columbus, Ohio, U.S.","Columbus, Ohio",39.96222,-83.00056,88
+Disney,,,,,,,,89
+Arcángel,Arcángel,https://en.wikipedia.org/wiki/Arc%C3%A1ngel,Born,"New York City, New York, U.S.",New York City,40.7128,-74.0061,90
+Red Hot Chili Peppers,Red Hot Chili Peppers,https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers,Origin,"Los Angeles, California, U.S.","Los Angeles, California, U.S.",34.05,-118.25,91
+Camila Cabello,Camila Cabello,https://en.wikipedia.org/wiki/Camila_Cabello,Born,"Cojímar, Habana del Este, Cuba",Cojímar,23.135,-82.394,92
+$uicideboy$,Suicideboys,https://en.wikipedia.org/wiki/$uicideboy$,Origin,"New Orleans, Louisiana, U.S.","New Orleans, Louisiana",29.9761,-90.0783,93
+OneRepublic,OneRepublic,https://en.wikipedia.org/wiki/OneRepublic,Origin,"Colorado Springs, Colorado, U.S.","Colorado Springs, Colorado",38.85778,-104.60583,94
+Avicii,Avicii,https://en.wikipedia.org/wiki/Avicii,Born,"Stockholm, Sweden",Stockholm,59.32944,18.06861,95
+Diplo,Diplo,https://en.wikipedia.org/wiki/Diplo,Born,"Tupelo, Mississippi, U.S.","Tupelo, Mississippi",34.25972,-88.72583,96
+Snoop Dogg,Snoop Dogg,https://en.wikipedia.org/wiki/Snoop_Dogg,Born,"Long Beach, California, U.S.","Long Beach, California",33.76833,-118.19556,97
+Romeo Santos,Romeo Santos,https://en.wikipedia.org/wiki/Romeo_Santos,Born,New York City,New York City,40.7128,-74.0061,98
+50 Cent,50 Cent,https://en.wikipedia.org/wiki/50_Cent,Born,"New York City, U.S.","New York City, U.S.",40.7128,-74.0061,99
+Natanael Cano,Natanael Cano,https://en.wikipedia.org/wiki/Natanael_Cano,Born,"Hermosillo, Sonora, Mexico",Hermosillo,29.09889,-110.95417,100
+YoungBoy Never Broke Again,YoungBoy Never Broke Again,https://en.wikipedia.org/wiki/YoungBoy_Never_Broke_Again,Born,"Baton Rouge, Louisiana, U.S.","Baton Rouge, Louisiana",30.4475,-91.17861,101
+Mac Miller,Mac Miller,https://en.wikipedia.org/wiki/Mac_Miller,Born,"Pittsburgh, Pennsylvania, U.S.",Pittsburgh,40.43972,-79.97639,102
+DaBaby,DaBaby,https://en.wikipedia.org/wiki/DaBaby,Born,"Cleveland, Ohio, U.S.",Cleveland,41.4992,-81.6947,103
+Don Toliver,Don Toliver,https://en.wikipedia.org/wiki/Don_Toliver,Born,"Houston, Texas, U.S.",Houston,29.75667,-95.36528,104
+Zach Bryan,Zach Bryan,https://en.wikipedia.org/wiki/Zach_Bryan,Born,"Yokosuka, Japan",Yokosuka,35.2815,139.672083,105
+Kygo,Kygo,https://en.wikipedia.org/wiki/Kygo,Born,Singapore,Singapore,1.283,103.833,106
+Sech,Sech (singer),https://en.wikipedia.org/wiki/Sech_(singer),Born,"Río Abajo, Panama",Río Abajo,9.01944,-79.50139,107
+The Neighbourhood,The Neighbourhood,https://en.wikipedia.org/wiki/The_Neighbourhood,Origin,"Newbury Park, California, U.S.","Newbury Park, California",34.18417,-118.90972,108
+Quavo,Quavo,https://en.wikipedia.org/wiki/Quavo,Born,"Athens, Georgia, U.S.","Athens, Georgia",33.95,-83.383,109
+Henrique & Juliano,Henrique & Juliano,https://en.wikipedia.org/wiki/Henrique_%26_Juliano,Origin,"Palmeirópolis, Tocantins, Brazil",Palmeirópolis,-13.067,-48.367,110
+Luke Combs,Luke Combs,https://en.wikipedia.org/wiki/Luke_Combs,Born,"Huntersville, North Carolina, U.S.","Huntersville, North Carolina",35.40611,-80.87167,111
+Elton John,Elton John,https://en.wikipedia.org/wiki/Elton_John,Born,"Pinner, Middlesex, England",Pinner,51.5932,-0.3894,112
+Manuel Turizo,Manuel Turizo,https://en.wikipedia.org/wiki/Manuel_Turizo,Born,"Montería, Córdoba, Colombia",Montería,8.75,-75.883,113
+Trippie Redd,Trippie Redd,https://en.wikipedia.org/wiki/Trippie_Redd,Born,"Canton, Ohio, U.S.","Canton, Ohio",40.79861,-81.375,114
+Tate McRae,Tate McRae,https://en.wikipedia.org/wiki/Tate_McRae,Born,"Calgary, Alberta, Canada",Calgary,51.0475,-114.0625,115
+Lil Peep,Lil Peep,https://en.wikipedia.org/wiki/Lil_Peep,Born,"Allentown, Pennsylvania, U.S.","Allentown, Pennsylvania",40.60167,-75.47722,116
+Metallica,Metallica,https://en.wikipedia.org/wiki/Metallica,Origin,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,117
+Don Omar,Don Omar,https://en.wikipedia.org/wiki/Don_Omar,Born,"Santurce, San Juan, Puerto Rico","Santurce, San Juan, Puerto Rico",18.44667,-66.06889,118
+USHER,Usher (musician),https://en.wikipedia.org/wiki/Usher_(musician),Born,"Dallas, Texas, U.S.",Dallas,32.77917,-96.80889,119
+Charlie Puth,Charlie Puth,https://en.wikipedia.org/wiki/Charlie_Puth,Born,"Rumson, New Jersey, United States","Rumson, New Jersey",40.37194,-73.99944,120
+Justin Timberlake,Justin Timberlake,https://en.wikipedia.org/wiki/Justin_Timberlake,Born,"Memphis, Tennessee, U.S.","Memphis, Tennessee",35.14611,-90.05194,121
+Tiësto,Tiësto,https://en.wikipedia.org/wiki/Ti%C3%ABsto,Born,"Breda, North Brabant, Netherlands",Breda,51.58889,4.77583,122
+Sean Paul,Sean Paul,https://en.wikipedia.org/wiki/Sean_Paul,Born,"Kingston, Jamaica","Kingston, Jamaica",17.97139,-76.79306,123
+Tyga,Tyga,https://en.wikipedia.org/wiki/Tyga,Born,"Compton, California, U.S.","Compton, California",33.89667,-118.225,124
+Kali Uchis,Kali Uchis,https://en.wikipedia.org/wiki/Kali_Uchis,Born,"Alexandria, Virginia, U.S.","Alexandria, Virginia",38.82028,-77.05028,125
+Kodak Black,Kodak Black,https://en.wikipedia.org/wiki/Kodak_Black,Born,"Pompano Beach, Florida, U.S.","Pompano Beach, Florida",26.23472,-80.12556,126
+Jason Derulo,Jason Derulo,https://en.wikipedia.org/wiki/Jason_Derulo,Born,"Miramar, Florida, U.S.","Miramar, Florida",25.97667,-80.32306,127
+BLACKPINK,Blackpink,https://en.wikipedia.org/wiki/BLACKPINK,Origin,"Seoul, South Korea",Seoul,37.56,126.99,128
+JHAYCO,Jhayco,https://en.wikipedia.org/wiki/Jhayco,Born,"Río Piedras, San Juan, Puerto Rico","Río Piedras, Puerto Rico",18.39556,-66.04583,129
+Bebe Rexha,Bebe Rexha,https://en.wikipedia.org/wiki/Bebe_Rexha,Born,"New York City, U.S.","New York City, U.S.",40.7128,-74.0061,130
+Daft Punk,Daft Punk,https://en.wikipedia.org/wiki/Daft_Punk,Origin,"Paris, France","Paris, France",48.8567,2.3522,131
+Luis Miguel,Luis Miguel,https://en.wikipedia.org/wiki/Luis_Miguel,Born,"San Juan, Puerto Rico","San Juan, Puerto Rico",18.40639,-66.06389,132
+Demi Lovato,Demi Lovato,https://en.wikipedia.org/wiki/Demi_Lovato,Born,"Albuquerque, New Mexico, U.S.","Albuquerque, New Mexico",35.08444,-106.65167,133
+Akon,Akon,https://en.wikipedia.org/wiki/Akon,Born,"St. Louis, Missouri, U.S.",St. Louis,38.62722,-90.19778,134
+AC/DC,AC/DC,https://en.wikipedia.org/wiki/AC/DC,Origin,"Sydney, New South Wales, Australia",Sydney,-33.86778,151.21,135
+Sebastian Yatra,Sebastián Yatra,https://en.wikipedia.org/wiki/Sebastian_Yatra,Born,"Medellín, Antioquia, Colombia",Medellín,6.23083,-75.59056,136
+Carín León,Carín León,https://en.wikipedia.org/wiki/Car%C3%ADn_Le%C3%B3n,Born,"Hermosillo, Sonora, Mexico",Hermosillo,29.09889,-110.95417,137
+Alan Walker,Alan Walker,https://en.wikipedia.org/wiki/Alan_Walker,Born,"Northampton, England",Northampton,52.2303748,-0.8937527,138
+A Boogie Wit da Hoodie,A Boogie wit da Hoodie,https://en.wikipedia.org/wiki/A_Boogie_Wit_da_Hoodie,Born,"The Bronx, New York City, U.S.",The Bronx,40.83722,-73.88611,139
+Fleetwood Mac,Fleetwood Mac,https://en.wikipedia.org/wiki/Fleetwood_Mac,Origin,"London, England","London, England",51.50722,-0.1275,140
+Hozier,Hozier,https://en.wikipedia.org/wiki/Hozier,Born,"Newcastle, County Wicklow, Ireland","Newcastle, County Wicklow",53.0692,-6.0621,141
+Ellie Goulding,Ellie Goulding,https://en.wikipedia.org/wiki/Ellie_Goulding,Born,"Hereford, Herefordshire, England",Hereford,52.056,-2.716,142
+Radiohead,Radiohead,https://en.wikipedia.org/wiki/Radiohead,Origin,"Abingdon, Oxfordshire, England",Abingdon-on-Thames,51.67167,-1.27833,143
+Big Sean,Big Sean,https://en.wikipedia.org/wiki/Big_Sean,Born,"Santa Monica, California, U.S.","Santa Monica, California",34.02194,-118.48139,144
+Flo Rida,Flo Rida,https://en.wikipedia.org/wiki/Flo_Rida,Born,"Miami Gardens, Florida, U.S.","Miami Gardens, Florida",25.94194,-80.25639,145
+P!nk,Pink (singer),https://en.wikipedia.org/wiki/P!nk,Born,"Doylestown, Pennsylvania, U.S.","Doylestown, Pennsylvania",40.31278,-75.12889,146
+Nirvana,Nirvana (band),https://en.wikipedia.org/wiki/Nirvana_(band),Origin,"Aberdeen, Washington, U.S.","Aberdeen, Washington",46.95861,-123.81056,147
+Pop Smoke,Pop Smoke,https://en.wikipedia.org/wiki/Pop_Smoke,Born,"Brooklyn, New York City, U.S.",Brooklyn,40.65,-73.95,148
+Britney Spears,Britney Spears,https://en.wikipedia.org/wiki/Britney_Spears,Born,"McComb, Mississippi, U.S.","McComb, Mississippi",31.2444722,-90.4715917,149
+James Arthur,James Arthur,https://en.wikipedia.org/wiki/James_Arthur,Born,"Middlesbrough, North Yorkshire, England","Middlesbrough, North Yorkshire",54.57611,-1.23472,150
+Tory Lanez,Tory Lanez,https://en.wikipedia.org/wiki/Tory_Lanez,Born,"Brampton, Ontario, Canada",Brampton,43.68833,-79.76083,151
+Pharrell Williams,Pharrell Williams,https://en.wikipedia.org/wiki/Pharrell_Williams,Born,"Virginia Beach, Virginia, U.S.","Virginia Beach, Virginia",36.85,-75.97778,152
+DJ Snake,DJ Snake,https://en.wikipedia.org/wiki/DJ_Snake,Born,"Paris, France",Paris,48.8567,2.3522,153
+Daniel Caesar,Daniel Caesar,https://en.wikipedia.org/wiki/Daniel_Caesar,Born,"Scarborough, Ontario, Canada","Scarborough, Ontario",43.75583,-79.23083,154
+Black Eyed Peas,Black Eyed Peas,https://en.wikipedia.org/wiki/Black_Eyed_Peas,Origin,"Los Angeles, California",Los Angeles,34.05,-118.25,155
+Swae Lee,Swae Lee,https://en.wikipedia.org/wiki/Swae_Lee,Born,"Inglewood, California, U.S.","Inglewood, California",33.9575,-118.34611,156
+Shreya Ghoshal,Shreya Ghoshal,https://en.wikipedia.org/wiki/Shreya_Ghoshal,Born,"Berhampore, West Bengal, India",Berhampore,24.1,88.25,157
+Duki,Duki (rapper),https://en.wikipedia.org/wiki/Duki_(rapper),Born,"Almagro, Buenos Aires, Argentina",Buenos Aires,-34.60389,-58.38139,158
+Bizarrap,Bizarrap,https://en.wikipedia.org/wiki/Bizarrap,Born,"Ramos Mejía, Argentina",Ramos Mejía,-34.65,-58.567,159
+Migos,Migos,https://en.wikipedia.org/wiki/Migos,Origin,"Lawrenceville, Georgia, U.S.","Lawrenceville, Georgia",33.95222,-83.99333,160
+The Kid LAROI,The Kid Laroi,https://en.wikipedia.org/wiki/The_Kid_LAROI,Born,"Sydney, New South Wales, Australia",Sydney,-33.86778,151.21,161
+Marília Mendonça,Marília Mendonça,https://en.wikipedia.org/wiki/Mar%C3%ADlia_Mendon%C3%A7a,Born,"Cristianópolis, Goiás, Brazil",Cristianópolis,-17.19889,-48.69806,162
+Anitta,Anitta (singer),https://en.wikipedia.org/wiki/Anitta_(singer),Born,"Rio de Janeiro, Brazil",Rio de Janeiro,-22.91111,-43.20556,163
+Green Day,Green Day,https://en.wikipedia.org/wiki/Green_Day,Origin,"Rodeo, California, U.S.","Rodeo, California",38.03306,-122.26694,164
+Lil Durk,Lil Durk,https://en.wikipedia.org/wiki/Lil_Durk,Born,"Chicago, Illinois, U.S.",Chicago,41.88194,-87.62778,165
+Polo G,Polo G,https://en.wikipedia.org/wiki/Polo_G,Born,"Chicago, Illinois, U.S.",Chicago,41.88194,-87.62778,166
+A.R. Rahman,A. R. Rahman,https://en.wikipedia.org/wiki/A.R._Rahman,Born,"Madras, Madras State, India",Madras,13.0825,80.275,167
+G-Eazy,G-Eazy,https://en.wikipedia.org/wiki/G-Eazy,Born,"Oakland, California, US","Oakland, California",37.80444,-122.27083,168
+Kid Cudi,Kid Cudi,https://en.wikipedia.org/wiki/Kid_Cudi,Born,"Cleveland, Ohio, U.S.",Cleveland,41.4992,-81.6947,169
+Justin Quiles,Justin Quiles,https://en.wikipedia.org/wiki/Justin_Quiles,Born,"Bridgeport, Connecticut, U.S.","Bridgeport, Connecticut",41.18639,-73.19556,170
+Bob Marley & The Wailers,Bob Marley and the Wailers,https://en.wikipedia.org/wiki/Bob_Marley_%26_The_Wailers,Origin,"Kingston, Jamaica","Kingston, Jamaica",17.97139,-76.79306,171
+Stray Kids,Stray Kids,https://en.wikipedia.org/wiki/Stray_Kids,Origin,"Seoul, South Korea",Seoul,37.56,126.99,172
+Anirudh Ravichander,Anirudh Ravichander,https://en.wikipedia.org/wiki/Anirudh_Ravichander,Born,"Chennai, Tamil Nadu, India",Chennai,13.0825,80.275,173
+Ne-Yo,Ne-Yo,https://en.wikipedia.org/wiki/Ne-Yo,Born,"Camden, Arkansas, U.S.","Camden, Arkansas",33.58444,-92.83417,174
+Gucci Mane,Gucci Mane,https://en.wikipedia.org/wiki/Gucci_Mane,Born,"Bessemer, Alabama, US","Bessemer, Alabama",33.37111,-86.97278,175
+ROSALÍA,Rosalía,https://en.wikipedia.org/wiki/Rosal%C3%ADa,Born,"Sant Cugat del Vallès, Catalonia, Spain",Sant Cugat del Vallès,41.467,2.083,176
+Charli xcx,Charli XCX,https://en.wikipedia.org/wiki/Charli_xcx,Born,"Cambridge, England",Cambridge,52.205,0.1225,177
+Joji,Joji (musician),https://en.wikipedia.org/wiki/Joji_(musician),Born,"Osaka, Japan",Osaka,34.69389,135.50222,178
+Fall Out Boy,Fall Out Boy,https://en.wikipedia.org/wiki/Fall_Out_Boy,Origin,"Wilmette, Illinois, U.S.","Wilmette, Illinois",42.07722,-87.72361,179
+PARTYNEXTDOOR,PartyNextDoor,https://en.wikipedia.org/wiki/PARTYNEXTDOOR,Born,"Mississauga, Ontario, Canada",Mississauga,43.6,-79.65,180
+Jorge & Mateus,Jorge & Mateus,https://en.wikipedia.org/wiki/Jorge_%26_Mateus,Origin,"Itumbiara, Goiás, Brazil",Itumbiara,-18.41667,-49.21667,181
+Offset,Offset (rapper),https://en.wikipedia.org/wiki/Offset_(musician),Born,"Lawrenceville, Georgia, U.S.","Lawrenceville, Georgia",33.95222,-83.99333,182
+Panic! At The Disco,Panic! at the Disco,https://en.wikipedia.org/wiki/Panic!_At_The_Disco,Origin,"Las Vegas, Nevada, U.S.",Las Vegas,36.16917,-115.14056,183
+Tame Impala,Tame Impala,https://en.wikipedia.org/wiki/Tame_Impala,Origin,"Perth, Western Australia, Australia",Perth,-32.0,115.9,184
+Quevedo,Quevedo (singer),https://en.wikipedia.org/wiki/Quevedo_(rapper),Born,"Madrid, Spain",Madrid,40.4169,-3.7033,185
+Morat,Morat (band),https://en.wikipedia.org/wiki/Morat_(band),Origin,"Bogotá, Colombia",Bogotá,4.71111,-74.07222,186
+Zara Larsson,Zara Larsson,https://en.wikipedia.org/wiki/Zara_Larsson,Born,"Solna, Stockholm County, Sweden",Solna,59.35,18.0,187
+Tito Double P,Tito Double P,https://en.wikipedia.org/wiki/Tito_Double_P,Born,"Tepic, Nayarit, Mexico",Tepic,21.50833,-104.89306,188
+Jul,Jul (rapper),https://en.wikipedia.org/wiki/Jul_(rapper),Born,"Marseille, France",Marseille,43.2964,5.37,189
+2Pac,Tupac Shakur,https://en.wikipedia.org/wiki/2Pac,Born,"Manhattan, New York City, U.S.",Manhattan,40.7127,-74.0059,190
+Gorillaz,Gorillaz,https://en.wikipedia.org/wiki/Gorillaz,Origin,"London, England",London,51.50722,-0.1275,191
+Lewis Capaldi,Lewis Capaldi,https://en.wikipedia.org/wiki/Lewis_Capaldi,Born,"Glasgow, Scotland",Glasgow,55.86111,-4.25,192
+Grupo Frontera,Grupo Frontera,https://en.wikipedia.org/wiki/Grupo_Frontera,Origin,"Edinburg, Texas, U.S.","Edinburg, Texas",26.30417,-98.16389,193
+Camilo,Camilo (singer),https://en.wikipedia.org/wiki/Camilo_(singer),Born,"Medellín, Antioquia, Colombia",Medellín,6.23083,-75.59056,194
+Lenny Tavárez,Lenny Tavárez,https://en.wikipedia.org/wiki/Lenny_Tav%C3%A1rez,Born,"San Juan, Puerto Rico",San Juan (Puerto Rico),18.40639,-66.06389,195
+2 Chainz,2 Chainz,https://en.wikipedia.org/wiki/2_Chainz,Born,"College Park, Georgia, U.S.","College Park, Georgia",33.6175,-84.4675,196
+NF,NF (rapper),https://en.wikipedia.org/wiki/NF_(musician),Born,"Gladwin, Michigan, U.S.","Gladwin, Michigan",43.98306,-84.48972,197
+Bryson Tiller,Bryson Tiller,https://en.wikipedia.org/wiki/Bryson_Tiller,Born,"Louisville, Kentucky, U.S.","Louisville, Kentucky",38.25611,-85.75139,198
+Rels B,Rels B,https://en.wikipedia.org/wiki/Rels_B,Born,"Palma de Mallorca, Spain",Palma de Mallorca,39.567,2.65,199
+Roddy Ricch,Roddy Ricch,https://en.wikipedia.org/wiki/Roddy_Ricch,Born,"Compton, California, U.S.","Compton, California",33.89667,-118.225,200
+Guns N' Roses,Guns N' Roses,https://en.wikipedia.org/wiki/Guns_N%27_Roses,Origin,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,201
+Mariah Carey,Mariah Carey,https://en.wikipedia.org/wiki/Mariah_Carey,Born,"Huntington, New York, US","Huntington, New York",40.86,-73.35222,202
+Noah Kahan,Noah Kahan,https://en.wikipedia.org/wiki/Noah_Kahan,Born,"Strafford, Vermont, U.S.","Strafford, Vermont",43.87,-72.37722,203
+Megan Thee Stallion,Megan Thee Stallion,https://en.wikipedia.org/wiki/Megan_Thee_Stallion,Born,"San Antonio, Texas, U.S.",San Antonio,29.425,-98.4939,204
+Christian Nodal,Christian Nodal,https://en.wikipedia.org/wiki/Christian_Nodal,Born,"Caborca, Sonora, Mexico",Caborca,30.717,-112.15,205
+Brent Faiyaz,Brent Faiyaz,https://en.wikipedia.org/wiki/Brent_Faiyaz,Born,"Columbia, Maryland, U.S.","Columbia, Maryland",39.20361,-76.85694,206
+Martin Garrix,Martin Garrix,https://en.wikipedia.org/wiki/Martin_Garrix,Born,"Amstelveen, Netherlands",Amstelveen,52.3,4.85,207
+Banda MS de Sergio Lizárraga,Banda MS,https://en.wikipedia.org/wiki/Banda_MS_de_Sergio_Liz%C3%A1rraga,Origin,"Mazatlán, Sinaloa, México",Mazatlán,23.217,-106.417,208
+Pink Floyd,Pink Floyd,https://en.wikipedia.org/wiki/Pink_Floyd,Origin,"London, England","London, England",51.50722,-0.1275,209
+mgk,MGK,https://en.wikipedia.org/wiki/Mgk,Born,"Houston, Texas, U.S.",Houston,29.75667,-95.36528,210
+Wisin & Yandel,Wisin & Yandel,https://en.wikipedia.org/wiki/Wisin_%26_Yandel,Origin,"Cayey, Puerto Rico","Cayey, Puerto Rico",18.11167,-66.16583,211
+Dr. Dre,Dr. Dre,https://en.wikipedia.org/wiki/Dr._Dre,Born,"Compton, California, U.S.","Compton, California",33.89667,-118.225,212
+Mora,Mora (singer),https://en.wikipedia.org/wiki/Mora_(singer),Born,"San Juan, Puerto Rico","San Juan, Puerto Rico",18.40639,-66.06389,213
+Cigarettes After Sex,Cigarettes After Sex,https://en.wikipedia.org/wiki/Cigarettes_After_Sex,Origin,"El Paso, Texas, U.S.","El Paso, Texas",31.75917,-106.48861,214
+Childish Gambino,Donald Glover,https://en.wikipedia.org/wiki/Childish_Gambino,Born,"Edwards Air Force Base, California, U.S.",Edwards Air Force Base,34.90556,-117.88361,215
+Wisin,Wisin,https://en.wikipedia.org/wiki/Wisin,Born,"Cayey, Puerto Rico","Cayey, Puerto Rico",18.11167,-66.16583,216
+Major Lazer,Major Lazer,https://en.wikipedia.org/wiki/Major_Lazer,Origin,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,217
+John Mayer,John Mayer,https://en.wikipedia.org/wiki/John_Mayer,Born,"Bridgeport, Connecticut, U.S.","Bridgeport, Connecticut",41.18639,-73.19556,218
+Miguel,Miguel (singer),https://en.wikipedia.org/wiki/Miguel_(singer),Born,"Lynwood, California, U.S.","Lynwood, California",33.92472,-118.20194,219
+Lil Nas X,Lil Nas X,https://en.wikipedia.org/wiki/Lil_Nas_X,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,220
+System Of A Down,System of a Down,https://en.wikipedia.org/wiki/System_Of_A_Down,Origin,"Glendale, California, U.S.","Glendale, California",34.14611,-118.255,221
+Logic,Logic (rapper),https://en.wikipedia.org/wiki/Logic_(musician),Born,"Rockville, Maryland, U.S.","Rockville, Maryland",39.08,-77.14278,222
+ABBA,ABBA,https://en.wikipedia.org/wiki/ABBA,Origin,"Stockholm, Sweden",Stockholm,59.32944,18.06861,223
+Becky G,Becky G,https://en.wikipedia.org/wiki/Becky_G,Born,"Inglewood, California, U.S.","Inglewood, California",33.9575,-118.34611,224
+Yandel,Yandel,https://en.wikipedia.org/wiki/Yandel,Born,"Cayey, Puerto Rico","Cayey, Puerto Rico",18.11167,-66.16583,225
+Enrique Iglesias,Enrique Iglesias,https://en.wikipedia.org/wiki/Enrique_Iglesias,Born,"Madrid, Spain",Madrid,40.4169,-3.7033,226
+Lil Yachty,Lil Yachty,https://en.wikipedia.org/wiki/Lil_Yachty,Born,"Mableton, Georgia, U.S.","Mableton, Georgia",33.81833,-84.57611,227
+Luis R Conriquez,Luis R. Conriquez,https://en.wikipedia.org/wiki/Luis_R_Conriquez,Born,"Caborca, Sonora, Mexico",Caborca,30.717,-112.15,228
+Zion & Lennox,Zion & Lennox,https://en.wikipedia.org/wiki/Zion_%26_Lennox,Origin,"Carolina, Puerto Rico","Carolina, Puerto Rico",18.40611,-65.96722,229
+5 Seconds of Summer,5 Seconds of Summer,https://en.wikipedia.org/wiki/5_Seconds_of_Summer,Origin,"Sydney, New South Wales, Australia",Sydney,-33.86778,151.21,230
+Jack Harlow,Jack Harlow,https://en.wikipedia.org/wiki/Jack_Harlow,Born,"Louisville, Kentucky, U.S.","Louisville, Kentucky",38.25611,-85.75139,231
+TWICE,Twice,https://en.wikipedia.org/wiki/TWICE,Origin,"Seoul, South Korea",Seoul,37.56,126.99,232
+Ñengo Flow,Ñengo Flow,https://en.wikipedia.org/wiki/%C3%91engo_Flow,Born,"Río Piedras, Puerto Rico","Río Piedras, Puerto Rico",18.39556,-66.04583,233
+Ava Max,Ava Max,https://en.wikipedia.org/wiki/Ava_Max,Born,"Milwaukee, Wisconsin, US",Milwaukee,43.05,-87.95,234
+ZAYN,Zayn Malik,https://en.wikipedia.org/wiki/ZAYN_(singer),Born,"Bradford, West Yorkshire, England",Bradford,53.79444,-1.75194,235
+Michael Bublé,Michael Bublé,https://en.wikipedia.org/wiki/Michael_Bubl%C3%A9,Born,"Burnaby, British Columbia, Canada",Burnaby,49.267,-122.967,236
+Macklemore,Macklemore,https://en.wikipedia.org/wiki/Macklemore,Born,"Seattle, Washington, U.S.",Seattle,47.60389,-122.33,237
+Anne-Marie,Anne-Marie,https://en.wikipedia.org/wiki/Anne-Marie,Born,"East Tilbury, Essex, England",East Tilbury,51.4657,0.4294,238
+The Rolling Stones,The Rolling Stones,https://en.wikipedia.org/wiki/The_Rolling_Stones,Origin,"London, England",London,51.50722,-0.1275,239
+Frank Sinatra,Frank Sinatra,https://en.wikipedia.org/wiki/Frank_Sinatra,Born,"Hoboken, New Jersey, U.S.","Hoboken, New Jersey",40.745,-74.0325,240
+Robin Schulz,Robin Schulz,https://en.wikipedia.org/wiki/Robin_Schulz,Born,"Osnabrück, West Germany",Osnabrück,52.283,8.05,241
+Bryant Myers,Bryant Myers,https://en.wikipedia.org/wiki/Bryant_Myers,Born,"Carolina, Puerto Rico","Carolina, Puerto Rico",18.40611,-65.96722,242
+Gusttavo Lima,Gusttavo Lima,https://en.wikipedia.org/wiki/Gusttavo_Lima,Born,"Presidente Olegário, Minas Gerais, Brazil",Presidente Olegário,-18.41778,-46.41778,243
+Eladio Carrion,Eladio Carrión,https://en.wikipedia.org/wiki/Eladio_Carrion,Born,"Kansas City, Kansas, U.S.","Kansas City, Kansas",39.10667,-94.67639,244
+Grupo Firme,Grupo Firme,https://en.wikipedia.org/wiki/Grupo_Firme,Origin,"Tijuana, Baja California, Mexico",Tijuana,32.525,-117.03333,245
+Amitabh Bhattacharya,Amitabh Bhattacharya,https://en.wikipedia.org/wiki/Amitabh_Bhattacharya,Born,"Lucknow, Uttar Pradesh, India",Lucknow,26.85,80.95,246
+Alicia Keys,Alicia Keys,https://en.wikipedia.org/wiki/Alicia_Keys,Born,"New York City, U.S.","New York City, U.S.",40.7128,-74.0061,247
+Kesha,Kesha,https://en.wikipedia.org/wiki/Kesha,Born,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,248
+LAUV,Lauv,https://en.wikipedia.org/wiki/Lauv,Born,"San Francisco, California, U.S.",San Francisco,37.7775,-122.41639,249
+Madonna,Madonna,https://en.wikipedia.org/wiki/Madonna,Born,"Bay City, Michigan, US","Bay City, Michigan",43.595,-83.88861,250
+Reik,Reik,https://en.wikipedia.org/wiki/Reik,Origin,"Mexicali, Baja California, Mexico",Mexicali,32.66333,-115.46778,251
+John Legend,John Legend,https://en.wikipedia.org/wiki/John_Legend,Born,"Springfield, Ohio, U.S.","Springfield, Ohio",39.92,-83.77083,252
+Meghan Trainor,Meghan Trainor,https://en.wikipedia.org/wiki/Meghan_Trainor,Born,"Nantucket, Massachusetts, U.S.",Nantucket,41.28278,-70.09944,253
+Lil Tecca,Lil Tecca,https://en.wikipedia.org/wiki/Lil_Tecca,Born,"New York City, U.S.",New York City,40.7128,-74.0061,254
+Lorde,Lorde,https://en.wikipedia.org/wiki/Lorde,Born,"Takapuna, Auckland, New Zealand",Takapuna,-36.787,174.772,255
+MC Ryan SP,,,,,,,,256
+Chris Stapleton,Chris Stapleton,https://en.wikipedia.org/wiki/Chris_Stapleton,Born,"Lexington, Kentucky, U.S.","Lexington, Kentucky",38.04639,-84.49694,257
+French Montana,French Montana,https://en.wikipedia.org/wiki/French_Montana,Born,"Casablanca, Morocco",Casablanca,33.533,-7.583,258
+Melanie Martinez,Melanie Martinez,https://en.wikipedia.org/wiki/Melanie_Martinez,Born,"New York City, U.S.",New York City,40.7128,-74.0061,259
+Elvis Presley,Elvis Presley,https://en.wikipedia.org/wiki/Elvis_Presley,Born,"Tupelo, Mississippi, US","Tupelo, Mississippi",34.25972,-88.72583,260
+Rick Ross,Rick Ross,https://en.wikipedia.org/wiki/Rick_Ross,Born,"Clarksdale, Mississippi, U.S.","Clarksdale, Mississippi",34.2,-90.567,261
+Cris MJ,Cris MJ,https://en.wikipedia.org/wiki/Cris_MJ,Born,"La Serena, Chile","La Serena, Chile",-29.9,-71.25,262
+Zedd,Zedd,https://en.wikipedia.org/wiki/Zedd,Born,"Saratov, Russian SFSR, Soviet Union",Saratov,51.53,46.035,263
+Paramore,Paramore,https://en.wikipedia.org/wiki/Paramore,Origin,"Franklin, Tennessee, U.S.","Franklin, Tennessee",35.92917,-86.8575,264
+Chance the Rapper,Chance the Rapper,https://en.wikipedia.org/wiki/Chance_the_Rapper,Born,"Chicago, Illinois, U.S.",Chicago,41.88194,-87.62778,265
+Ninho,Ninho,https://en.wikipedia.org/wiki/Ninho,Born,"Paris, France",Paris,48.8567,2.3522,266
+blackbear,Blackbear (musician),https://en.wikipedia.org/wiki/Blackbear_(musician),Born,"Daytona Beach, Florida, U.S.","Daytona Beach, Florida",29.21083,-81.08944,267
+Creedence Clearwater Revival,Creedence Clearwater Revival,https://en.wikipedia.org/wiki/Creedence_Clearwater_Revival,Origin,"El Cerrito, California, U.S.","El Cerrito, California",37.91583,-122.31167,268
+T-Pain,T-Pain,https://en.wikipedia.org/wiki/T-Pain,Born,"Tallahassee, Florida, U.S.","Tallahassee, Florida",30.44194,-84.28194,269
+Jung Kook,Jung Kook,https://en.wikipedia.org/wiki/Jung_Kook,Born,"Busan, South Korea",Busan,35.18,129.075,270
+Skrillex,Skrillex,https://en.wikipedia.org/wiki/Skrillex,Born,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,271
+DJ Khaled,DJ Khaled,https://en.wikipedia.org/wiki/DJ_Khaled,Born,"New Orleans, Louisiana, U.S.",New Orleans,29.9761,-90.0783,272
+Wizkid,Wizkid,https://en.wikipedia.org/wiki/Wizkid,Born,"Ojuelegba, Lagos, Nigeria",Ojuelegba,6.50927,3.36685,273
+Oasis,Oasis (band),https://en.wikipedia.org/wiki/Oasis_(band),Origin,"Manchester, England",Manchester,53.47944,-2.24528,274
+Christina Aguilera,Christina Aguilera,https://en.wikipedia.org/wiki/Christina_Aguilera,Born,"New York City, US",New York City,40.7128,-74.0061,275
+Slipknot,Slipknot (band),https://en.wikipedia.org/wiki/Slipknot_(band),Origin,"Des Moines, Iowa, U.S.","Des Moines, Iowa",41.59083,-93.62083,276
+Irshad Kamil,Irshad Kamil,https://en.wikipedia.org/wiki/Irshad_Kamil,Born,"Malerkotla, Punjab, India",Malerkotla,30.5167,75.8833,277
+Little Mix,Little Mix,https://en.wikipedia.org/wiki/Little_Mix,Origin,"London, England","London, England",51.50722,-0.1275,278
+Beéle,Beéle,https://en.wikipedia.org/wiki/Be%C3%A9le,Born,"Barranquilla, Atlántico, Colombia",Barranquilla,10.98333,-74.80194,279
+The Notorious B.I.G.,The Notorious B.I.G.,https://en.wikipedia.org/wiki/The_Notorious_B.I.G.,Born,"New York City, U.S.","New York City, U.S.",40.7128,-74.0061,280
+Mitski,Mitski,https://en.wikipedia.org/wiki/Mitski,Born,"Mie Prefecture, Japan",Mie Prefecture,34.7,136.5,281
+Tainy,Tainy,https://en.wikipedia.org/wiki/Tainy,Born,"San Juan, Puerto Rico","San Juan, Puerto Rico",18.40639,-66.06389,282
+Zé Neto & Cristiano,,,,,,,,283
+Rammstein,Rammstein,https://en.wikipedia.org/wiki/Rammstein,Origin,"Berlin, Germany",Berlin,52.52,13.405,284
+Labrinth,Labrinth,https://en.wikipedia.org/wiki/Labrinth,Born,"Hackney, London, England",London Borough of Hackney,51.55,-0.05833,285
+Chencho Corleone,Chencho Corleone,https://en.wikipedia.org/wiki/Chencho_Corleone,Born,"Guayama, Puerto Rico","Guayama, Puerto Rico",17.97417,-66.11,286
+Darell,Darell (rapper),https://en.wikipedia.org/wiki/Darell_(rapper),Born,Puerto Rico,Puerto Rico,18.217,-66.5,287
+Bon Jovi,Bon Jovi,https://en.wikipedia.org/wiki/Bon_Jovi,Origin,"Sayreville, New Jersey, U.S.","Sayreville, New Jersey",40.4625,-74.325,288
+The Killers,The Killers,https://en.wikipedia.org/wiki/The_Killers,Origin,"Las Vegas, Nevada, U.S.",Las Vegas,36.16917,-115.14056,289
+blink-182,Blink-182,https://en.wikipedia.org/wiki/Blink-182,Origin,"Poway, California, U.S.","Poway, California",32.97,-117.03861,290
+Summer Walker,Summer Walker,https://en.wikipedia.org/wiki/Summer_Walker,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,291
+Jhené Aiko,Jhené Aiko,https://en.wikipedia.org/wiki/Jhen%C3%A9_Aiko,Born,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,292
+Kehlani,Kehlani,https://en.wikipedia.org/wiki/Kehlani,Born,"Oakland, California, U.S.","Oakland, California",37.80444,-122.27083,293
+Clean Bandit,Clean Bandit,https://en.wikipedia.org/wiki/Clean_Bandit,Origin,"Cambridge, England",Cambridge,52.205,0.1225,294
+David Bowie,David Bowie,https://en.wikipedia.org/wiki/David_Bowie,Born,"London, England","London, England",51.50722,-0.1275,295
+U2,U2,https://en.wikipedia.org/wiki/U2,Origin,"Dublin, Ireland","Dublin, Ireland",53.35,-6.26028,296
+Aventura,Aventura (band),https://en.wikipedia.org/wiki/Aventura_(band),Origin,"The Bronx, New York",The Bronx,40.83722,-73.88611,297
+Foo Fighters,Foo Fighters,https://en.wikipedia.org/wiki/Foo_Fighters,Origin,"Seattle, Washington, U.S.",Seattle,47.60389,-122.33,298
+The 1975,The 1975,https://en.wikipedia.org/wiki/The_1975,Origin,"Wilmslow, Cheshire, England",Wilmslow,53.325,-2.239,299
+Maria Becerra,María Becerra,https://en.wikipedia.org/wiki/Maria_Becerra,Born,"Quilmes, Buenos Aires, Argentina",Quilmes,-34.71667,-58.26667,300
+Plan B,Plan B (musician),https://en.wikipedia.org/wiki/Plan_B_(musician),Born,"London, England",London,51.50722,-0.1275,301
+Steve Lacy,Steve Lacy,https://en.wikipedia.org/wiki/Steve_Lacy,Born,"Compton, California, U.S.","Compton, California",33.89667,-118.225,302
+De La Ghetto,De la Ghetto,https://en.wikipedia.org/wiki/De_La_Ghetto,Born,"New York City, U.S.",New York City,40.7128,-74.0061,303
+Troye Sivan,Troye Sivan,https://en.wikipedia.org/wiki/Troye_Sivan,Born,"Johannesburg, South Africa",Johannesburg,-26.20444,28.04556,304
+Conan Gray,Conan Gray,https://en.wikipedia.org/wiki/Conan_Gray,Born,"Lemon Grove, California, U.S.","Lemon Grove, California",32.74139,-117.03167,305
+Ludacris,Ludacris,https://en.wikipedia.org/wiki/Ludacris,Born,"Champaign, Illinois, U.S.","Champaign, Illinois",40.1164,-88.2436,306
+Burna Boy,Burna Boy,https://en.wikipedia.org/wiki/Burna_Boy,Born,"Port Harcourt, Rivers State, Nigeria",Port Harcourt,4.82417,7.03361,307
+Danny Ocean,Danny Ocean (singer),https://en.wikipedia.org/wiki/Danny_Ocean_(singer),Born,"Caracas, Venezuela",Caracas,10.50611,-66.91444,308
+Meek Mill,Meek Mill,https://en.wikipedia.org/wiki/Meek_Mill,Born,"Philadelphia, Pennsylvania, U.S.",Philadelphia,39.9528,-75.1636,309
+My Chemical Romance,My Chemical Romance,https://en.wikipedia.org/wiki/My_Chemical_Romance,Origin,"New Jersey, U.S.",New Jersey,40.0,-74.5,310
+Alessia Cara,Alessia Cara,https://en.wikipedia.org/wiki/Alessia_Cara,Born,"Mississauga, Ontario, Canada",Mississauga,43.6,-79.65,311
+Vishal-Shekhar,Vishal–Shekhar,https://en.wikipedia.org/wiki/Vishal-Shekhar,Origin,"Mumbai, Maharashtra, India",Mumbai,19.07611,72.8775,312
+Paulo Londra,Paulo Londra,https://en.wikipedia.org/wiki/Paulo_Londra,Born,"Córdoba, Argentina","Córdoba, Argentina",-31.417,-64.183,313
+La Arrolladora Banda El Limón De Rene Camacho,,,,,,,,314
+Yeat,Yeat,https://en.wikipedia.org/wiki/Yeat,Born,"Irvine, California, U.S.","Irvine, California",33.66944,-117.82306,315
+Matheus & Kauan,Matheus & Kauan,https://en.wikipedia.org/wiki/Matheus_%26_Kauan,Origin,"Itapuranga, Goiás",Itapuranga,-15.56194,-49.94889,316
+Alok,Alok (DJ),https://en.wikipedia.org/wiki/Alok_(DJ),Born,"Goiânia, Goiás, Brazil",Goiânia,-16.667,-49.25,317
+Bring Me The Horizon,Bring Me the Horizon,https://en.wikipedia.org/wiki/Bring_Me_The_Horizon,Origin,"Sheffield, South Yorkshire, England",Sheffield,53.38083,-1.47028,318
+Central Cee,Central Cee,https://en.wikipedia.org/wiki/Central_Cee,Born,"Notting Hill, London, England",Notting Hill,51.5096,-0.2043,319
+League of Legends,,,,,,,,320
+Mac DeMarco,Mac DeMarco,https://en.wikipedia.org/wiki/Mac_DeMarco,Born,"Duncan, British Columbia, Canada","Duncan, British Columbia",48.7786,-123.7081,321
+Benson Boone,Benson Boone,https://en.wikipedia.org/wiki/Benson_Boone,Born,"Monroe, Washington, U.S.","Monroe, Washington",47.85778,-121.98833,322
+Dalex,Dalex,https://en.wikipedia.org/wiki/Dalex,Born,"Philadelphia, Pennsylvania, U.S.",Philadelphia,39.9528,-75.1636,323
+Nickelback,Nickelback,https://en.wikipedia.org/wiki/Nickelback,Origin,"Hanna, Alberta, Canada","Hanna, Alberta",51.63833,-111.94194,324
+Marc Anthony,Marc Anthony,https://en.wikipedia.org/wiki/Marc_Anthony,Born,"New York City, U.S.","New York City, U.S.",40.7128,-74.0061,325
+Maná,Maná,https://en.wikipedia.org/wiki/Man%C3%A1,Origin,"Guadalajara, Jalisco, Mexico",Guadalajara,20.67667,-103.3475,326
+Led Zeppelin,Led Zeppelin,https://en.wikipedia.org/wiki/Led_Zeppelin,Origin,"London, England",London,51.50722,-0.1275,327
+Måneskin,Måneskin,https://en.wikipedia.org/wiki/M%C3%A5neskin,Origin,"Rome, Italy",Rome,41.89333,12.48278,328
+Florida Georgia Line,Florida Georgia Line,https://en.wikipedia.org/wiki/Florida_Georgia_Line,Origin,"Nashville, Tennessee, U.S.","Nashville, Tennessee",36.16222,-86.77444,329
+Luis Fonsi,Luis Fonsi,https://en.wikipedia.org/wiki/Luis_Fonsi,Born,"San Juan, Puerto Rico","San Juan, Puerto Rico",18.40639,-66.06389,330
+RAYE,Raye,https://en.wikipedia.org/wiki/RAYE,Born,"Tooting, London, England",Tooting,51.428,-0.165,331
+Neton Vega,Netón Vega,https://en.wikipedia.org/wiki/Neton_Vega,Born,"La Paz, Baja California Sur, Mexico","La Paz, Baja California Sur",24.14222,-110.31083,332
+Gracie Abrams,Gracie Abrams,https://en.wikipedia.org/wiki/Gracie_Abrams,Born,"Los Angeles, California, U.S.","Los Angeles, California, U.S.",34.05,-118.25,333
+Timbaland,Timbaland,https://en.wikipedia.org/wiki/Timbaland,Born,"Norfolk, Virginia, U.S.","Norfolk, Virginia",36.84694,-76.28528,334
+Jeremih,Jeremih,https://en.wikipedia.org/wiki/Jeremih,Born,"Chicago, Illinois, U.S.",Chicago,41.88194,-87.62778,335
+The Lumineers,The Lumineers,https://en.wikipedia.org/wiki/The_Lumineers,Origin,"Ramsey, New Jersey, U.S.","Ramsey, New Jersey",41.061325,-74.146996,336
+Oscar Maydon,Óscar Maydon,https://en.wikipedia.org/wiki/Oscar_Maydon,Born,"Mexicali, Baja California, Mexico",Mexicali,32.66333,-115.46778,337
+Anderson .Paak,Anderson .Paak,https://en.wikipedia.org/wiki/Anderson_.Paak,Born,"Oxnard, California, U.S.","Oxnard, California",34.19139,-119.1825,338
+Chase Atlantic,Chase Atlantic,https://en.wikipedia.org/wiki/Chase_Atlantic,Origin,"Cairns, Queensland, Australia",Cairns,-16.92,145.78,339
+Julión Álvarez y su Norteño Banda,Julión Álvarez,https://en.wikipedia.org/wiki/Juli%C3%B3n_%C3%81lvarez_y_su_Norte%C3%B1o_Banda,Born,"La Concordia, Chiapas, Mexico","La Concordia, Chiapas",16.117,-92.683,340
+Prince Royce,Prince Royce,https://en.wikipedia.org/wiki/Prince_Royce,Born,"New York City, U.S.","New York City, U.S.",40.7128,-74.0061,341
+Bastille,Bastille (band),https://en.wikipedia.org/wiki/Bastille_(band),Origin,"London, England",London,51.50722,-0.1275,342
+Sfera Ebbasta,Sfera Ebbasta,https://en.wikipedia.org/wiki/Sfera_Ebbasta,Born,"Sesto San Giovanni, Lombardy, Italy",Sesto San Giovanni,45.533,9.233,343
+Florence + The Machine,Florence and the Machine,https://en.wikipedia.org/wiki/Florence_%2B_The_Machine,Origin,"London, England",London,51.50722,-0.1275,344
+YG,YG (rapper),https://en.wikipedia.org/wiki/YG_(musician),Born,"Compton, California, U.S.","Compton, California",33.89667,-118.225,345
+Alejandro Sanz,Alejandro Sanz,https://en.wikipedia.org/wiki/Alejandro_Sanz,Born,"Madrid, Spain",Madrid,40.4169,-3.7033,346
+Lil Tjay,Lil Tjay,https://en.wikipedia.org/wiki/Lil_Tjay,Born,"New York City, U.S.",New York City,40.7128,-74.0061,347
+GIVĒON,Giveon,https://en.wikipedia.org/wiki/GIV%C4%92ON,Born,"Long Beach, California, U.S.","Long Beach, California",33.76833,-118.19556,348
+Billy Joel,Billy Joel,https://en.wikipedia.org/wiki/Billy_Joel,Born,"New York City, U.S.","New York City, U.S.",40.7128,-74.0061,349
+Luke Bryan,Luke Bryan,https://en.wikipedia.org/wiki/Luke_Bryan,Born,"Edison, Georgia, U.S.","Edison, Georgia",31.56083,-84.73806,350
+Muse,Muse (band),https://en.wikipedia.org/wiki/Muse_(band),Origin,"Teignmouth, Devon, England",Teignmouth,50.5515,-3.4886,351
+Jonas Blue,Jonas Blue,https://en.wikipedia.org/wiki/Jonas_Blue,Born,"Essex, England",Essex,51.75,0.583,352
+Teddy Swims,Teddy Swims,https://en.wikipedia.org/wiki/Teddy_Swims,Born,"Conyers, Georgia, U.S.","Conyers, Georgia",33.66639,-84.0075,353
+Juanes,Juanes,https://en.wikipedia.org/wiki/Juanes,Born,"Medellín, Colombia",Medellín,6.23083,-75.59056,354
+Jennifer Lopez,Jennifer Lopez,https://en.wikipedia.org/wiki/Jennifer_Lopez,Born,"New York City, U.S.","New York City, U.S.",40.7128,-74.0061,355
+Cartel De Santa,Cartel de Santa,https://en.wikipedia.org/wiki/Cartel_De_Santa,Origin,"Santa Catarina, Nuevo León, Mexico","Santa Catarina, Nuevo León",25.683,-100.45,356
+T.I.,T.I.,https://en.wikipedia.org/wiki/T.I.,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,357
+Gabito Ballesteros,Gabito Ballesteros,https://en.wikipedia.org/wiki/Gabito_Ballesteros,Born,"Cumpas, Sonora, Mexico",Sonora,29.64611,-110.86889,358
+El Alfa,El Alfa,https://en.wikipedia.org/wiki/El_Alfa,Born,"Bajos de Haina, Dominican Republic",Bajos de Haina,18.417,-70.033,359
+Alka Yagnik,Alka Yagnik,https://en.wikipedia.org/wiki/Alka_Yagnik,Born,"Kolkata, West Bengal, India",Kolkata,22.5675,88.37,360
+Blessd,Blessd,https://en.wikipedia.org/wiki/Blessd,Born,"Itagüí, Antioquia, Colombia",Itagüí,6.167,-75.617,361
+NATTI NATASHA,Natti Natasha,https://en.wikipedia.org/wiki/Natti_Natasha,Born,"Santiago de los Caballeros, Dominican Republic",Santiago de los Caballeros,19.45722,-70.68889,362
+Bruce Springsteen,Bruce Springsteen,https://en.wikipedia.org/wiki/Bruce_Springsteen,Born,"Long Branch, New Jersey, U.S.","Long Branch, New Jersey",40.295372,-73.989899,363
+Alfredo Olivas,Alfredo Olivas,https://en.wikipedia.org/wiki/Alfredo_Olivas,Born,"Ciudad Obregón, Sonora, Mexico",Ciudad Obregón,27.49389,-109.93889,364
+Jonas Brothers,Jonas Brothers,https://en.wikipedia.org/wiki/Jonas_Brothers,Origin,"Wyckoff, New Jersey, U.S.","Wyckoff, New Jersey",40.999093,-74.168849,365
+Hans Zimmer,Hans Zimmer,https://en.wikipedia.org/wiki/Hans_Zimmer,Born,"Frankfurt, West Germany",Frankfurt,50.11056,8.68222,366
+Julia Michaels,Julia Michaels,https://en.wikipedia.org/wiki/Julia_Michaels,Born,"Davenport, Iowa, U.S.","Davenport, Iowa",41.55682,-90.603948,367
+Deftones,Deftones,https://en.wikipedia.org/wiki/Deftones,Origin,"Sacramento, California, U.S.","Sacramento, California",38.58111,-121.49389,368
+Clairo,Clairo,https://en.wikipedia.org/wiki/Clairo,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,369
+Whitney Houston,Whitney Houston,https://en.wikipedia.org/wiki/Whitney_Houston,Born,"Newark, New Jersey, U.S.","Newark, New Jersey",40.7356,-74.1722,370
+Tove Lo,Tove Lo,https://en.wikipedia.org/wiki/Tove_Lo,Born,"Helsingborg, Sweden",Helsingborg,56.05,12.717,371
+DJ Luian,DJ Luian,https://en.wikipedia.org/wiki/DJ_Luian,Born,"Carolina, Puerto Rico","Carolina, Puerto Rico",18.40611,-65.96722,372
+Amy Winehouse,Amy Winehouse,https://en.wikipedia.org/wiki/Amy_Winehouse,Born,"Southgate, London, England","Southgate, London",51.6316,-0.1265,373
+TV Girl,TV Girl,https://en.wikipedia.org/wiki/TV_Girl,Origin,"San Diego, California, U.S.",San Diego,32.715,-117.1625,374
+Tanishk Bagchi,Tanishk Bagchi,https://en.wikipedia.org/wiki/Tanishk_Bagchi,Born,"Kolkata, West Bengal, India",Kolkata,22.5675,88.37,375
+Dave,Dave (rapper),https://en.wikipedia.org/wiki/Dave_(rapper),Born,"London, England","London, England",51.50722,-0.1275,376
+Avril Lavigne,Avril Lavigne,https://en.wikipedia.org/wiki/Avril_Lavigne,Born,"Belleville, Ontario, Canada","Belleville, Ontario",44.167,-77.383,377
+Lost Frequencies,Lost Frequencies,https://en.wikipedia.org/wiki/Lost_Frequencies,Born,"Brussels, Belgium",City of Brussels,50.84667,4.3525,378
+Kings of Leon,Kings of Leon,https://en.wikipedia.org/wiki/Kings_of_Leon,Origin,"Mount Juliet, Tennessee, U.S.","Mount Juliet, Tennessee",36.20278,-86.51361,379
+Joan Sebastian,Joan Sebastian,https://en.wikipedia.org/wiki/Joan_Sebastian,Born,"Juliantla, Guerrero, Mexico",Juliantla,18.317,-99.867,380
+Alejandro Fernández,Alejandro Fernández,https://en.wikipedia.org/wiki/Alejandro_Fern%C3%A1ndez,Born,"Guadalajara, Jalisco, Mexico",Guadalajara,20.67667,-103.3475,381
+Glass Animals,Glass Animals,https://en.wikipedia.org/wiki/Glass_Animals,Origin,"Oxford, England",Oxford,51.75194,-1.25778,382
+Sachin-Jigar,Sachin–Jigar,https://en.wikipedia.org/wiki/Sachin-Jigar,Origin,"Mumbai, Maharashtra, India",Mumbai,19.07611,72.8775,383
+Fetty Wap,Fetty Wap,https://en.wikipedia.org/wiki/Fetty_Wap,Born,"Paterson, New Jersey, U.S.","Paterson, New Jersey",40.91667,-74.17222,384
+NAV,Nav (rapper),https://en.wikipedia.org/wiki/NAV_(rapper),Born,"Toronto, Ontario, Canada",Toronto,43.6525,-79.38167,385
+Jack Johnson,Jack Johnson (musician),https://en.wikipedia.org/wiki/Jack_Johnson_(musician),Born,"North Shore, Oahu, Hawaii, U.S.",North Shore (Oahu),21.6197,-158.0856,386
+SEVENTEEN,Seventeen (South Korean band),https://en.wikipedia.org/wiki/SEVENTEEN,Origin,"Seoul, South Korea",Seoul,37.56,126.99,387
+The Script,The Script,https://en.wikipedia.org/wiki/The_Script,Origin,"Dublin, Ireland",Dublin,53.35,-6.26028,388
+TINI,Tini (singer),https://en.wikipedia.org/wiki/TINI,Born,"Buenos Aires, Argentina",Buenos Aires,-34.60389,-58.38139,389
+Backstreet Boys,Backstreet Boys,https://en.wikipedia.org/wiki/Backstreet_Boys,Origin,"Orlando, Florida, U.S.","Orlando, Florida",28.54222,-81.37917,390
+Jimin,Jimin,https://en.wikipedia.org/wiki/Jimin,Born,"Busan, South Korea",Busan,35.18,129.075,391
+Mambo Kingz,,,,,,,,392
+NLE Choppa,NLE Choppa,https://en.wikipedia.org/wiki/NLE_Choppa,Born,"Memphis, Tennessee, U.S.","Memphis, Tennessee",35.14611,-90.05194,393
+GIMS,Gims,https://en.wikipedia.org/wiki/GIMS,Born,"Kinshasa, DR Congo",Kinshasa,-4.32194,15.31194,394
+Calibre 50,Calibre 50,https://en.wikipedia.org/wiki/Calibre_50,Origin,"Mazatlán, Sinaloa, Mexico",Mazatlán,23.217,-106.417,395
+Chappell Roan,Chappell Roan,https://en.wikipedia.org/wiki/Chappell_Roan,Born,"Willard, Missouri, U.S.","Willard, Missouri",37.29444,-93.42333,396
+Stevie Wonder,Stevie Wonder,https://en.wikipedia.org/wiki/Stevie_Wonder,Born,"Saginaw, Michigan, U.S.","Saginaw, Michigan",43.42,-83.95,397
+Juicy J,Juicy J,https://en.wikipedia.org/wiki/Juicy_J,Born,"Memphis, Tennessee, U.S.","Memphis, Tennessee",35.14611,-90.05194,398
+Mark Ronson,Mark Ronson,https://en.wikipedia.org/wiki/Mark_Ronson,Born,"London, England",London,51.50722,-0.1275,399
+Kelly Clarkson,Kelly Clarkson,https://en.wikipedia.org/wiki/Kelly_Clarkson,Born,"Fort Worth, Texas, U.S.","Fort Worth, Texas",32.75639,-97.3325,400
+The Offspring,The Offspring,https://en.wikipedia.org/wiki/The_Offspring,Origin,"Garden Grove, California, U.S.","Garden Grove, California",33.77889,-117.96028,401
+Bonez MC,Bonez MC,https://en.wikipedia.org/wiki/Bonez_MC,Born,"Hamburg, West Germany",Hamburg,53.55,10.0,402
+Bibi Blocksberg,,,,,,,,403
+Milo j,Milo J,https://en.wikipedia.org/wiki/Milo_J,Born,"Morón, Buenos Aires, Argentina","Morón, Buenos Aires",-34.65,-58.617,404
+Jay Wheeler,Jay Wheeler,https://en.wikipedia.org/wiki/Jay_Wheeler,Born,"Salinas, Puerto Rico","Salinas, Puerto Rico",17.977,-66.298,405
+felix jaehn,Felix Jaehn,https://en.wikipedia.org/wiki/Felix_Jaehn,Born,"Hamburg, Germany",Hamburg,53.55,10.0,406
+Niall Horan,Niall Horan,https://en.wikipedia.org/wiki/Niall_Horan,Born,"Mullingar, County Westmeath, Ireland",Mullingar,53.5224,-7.3378,407
+6ix9ine,6ix9ine,https://en.wikipedia.org/wiki/6ix9ine,Born,"New York City, U.S.",New York City,40.7128,-74.0061,408
+Nate Dogg,Nate Dogg,https://en.wikipedia.org/wiki/Nate_Dogg,Born,"Clarksdale, Mississippi, U.S.","Clarksdale, Mississippi",34.2,-90.567,409
+Noriel,Noriel,https://en.wikipedia.org/wiki/Noriel,Born,"Hato Rey, Puerto Rico",Hato Rey,18.4235,-66.0576,410
+Vicente Fernández,Vicente Fernández,https://en.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez,Born,"Guadalajara, Jalisco, Mexico",Guadalajara,20.67667,-103.3475,411
+Three Days Grace,Three Days Grace,https://en.wikipedia.org/wiki/Three_Days_Grace,Origin,"Norwood, Ontario, Canada",Asphodel–Norwood,44.35306,-78.01833,412
+Aerosmith,Aerosmith,https://en.wikipedia.org/wiki/Aerosmith,Origin,"Boston, Massachusetts, U.S.",Boston,42.36028,-71.05778,413
+Bee Gees,Bee Gees,https://en.wikipedia.org/wiki/Bee_Gees,,,,,,414
+Udit Narayan,Udit Narayan,https://en.wikipedia.org/wiki/Udit_Narayan,Born,"Baisi, Supaul district, Bihar, India",Supaul district,25.93,86.25,415
+Piso 21,Piso 21,https://en.wikipedia.org/wiki/Piso_21,Origin,"Medellín, Colombia",Medellín,6.23083,-75.59056,416
+Rod Wave,Rod Wave,https://en.wikipedia.org/wiki/Rod_Wave,Born,"St. Petersburg, Florida, U.S.","St. Petersburg, Florida",27.82222,-82.67056,417
+Vance Joy,Vance Joy,https://en.wikipedia.org/wiki/Vance_Joy,Born,"Melbourne, Victoria, Australia",Melbourne,-37.81417,144.96306,418
+Bon Iver,Bon Iver,https://en.wikipedia.org/wiki/Bon_Iver,Origin,"Eau Claire, Wisconsin, U.S.","Eau Claire, Wisconsin",44.817,-91.5,419
+Eslabon Armado,Eslabón Armado,https://en.wikipedia.org/wiki/Eslabon_Armado,Origin,"Patterson, California, U.S.","Patterson, California",37.47306,-121.13278,420
+JENNIE,Jennie (singer),https://en.wikipedia.org/wiki/JENNIE,Born,"Seongnam, Gyeonggi, South Korea",Seongnam,37.433,127.15,421
+Russ,Russ (rapper),https://en.wikipedia.org/wiki/Russ_(musician),Born,"Secaucus, New Jersey, U.S.","Secaucus, New Jersey",40.781958,-74.067649,422
+Rae Sremmurd,Rae Sremmurd,https://en.wikipedia.org/wiki/Rae_Sremmurd,Origin,"Tupelo, Mississippi, U.S.","Tupelo, Mississippi",34.25972,-88.72583,423
+Jess Glynne,Jess Glynne,https://en.wikipedia.org/wiki/Jess_Glynne,Born,"Hampstead, London, England",Hampstead,51.5541,-0.1744,424
+The Smiths,The Smiths,https://en.wikipedia.org/wiki/The_Smiths,Origin,"Manchester, England",Manchester,53.47944,-2.24528,425
+Eagles,Eagles (band),https://en.wikipedia.org/wiki/Eagles_(band),Origin,"Los Angeles, California, U.S.",Los Angeles,34.05,-118.25,426
+The Police,The Police,https://en.wikipedia.org/wiki/The_Police,Origin,"London, England","London, England",51.50722,-0.1275,427
+Phil Collins,Phil Collins,https://en.wikipedia.org/wiki/Phil_Collins,Born,"London, England","London, England",51.50722,-0.1275,428
+The Strokes,The Strokes,https://en.wikipedia.org/wiki/The_Strokes,Origin,"New York City, New York, U.S.",New York City,40.7128,-74.0061,429
+Atif Aslam,Atif Aslam,https://en.wikipedia.org/wiki/Atif_Aslam,Born,"Wazirabad, Punjab, Pakistan",Wazirabad,32.43528,74.11417,430
+Ovy On The Drums,Ovy on the Drums,https://en.wikipedia.org/wiki/Ovy_On_The_Drums,Born,"Medellín, Colombia",Medellín,6.23083,-75.59056,431
+Olivia Dean,Olivia Dean,https://en.wikipedia.org/wiki/Olivia_Dean,Born,"Tottenham, London, England",Tottenham,51.5975,-0.06806,432
+Dire Straits,Dire Straits,https://en.wikipedia.org/wiki/Dire_Straits,Origin,"London, England",London,51.50722,-0.1275,433
+NewJeans,NewJeans,https://en.wikipedia.org/wiki/NewJeans,Origin,"Seoul, South Korea",Seoul,37.56,126.99,434
+Avenged Sevenfold,Avenged Sevenfold,https://en.wikipedia.org/wiki/Avenged_Sevenfold,Origin,"Huntington Beach, California, U.S.","Huntington Beach, California",33.69278,-118.00028,435
+Ricardo Arjona,Ricardo Arjona,https://en.wikipedia.org/wiki/Ricardo_Arjona,Born,"Jocotenango, Guatemala",Jocotenango,14.58194,-90.74361,436
+Los Ángeles Azules,Los Ángeles Azules,https://en.wikipedia.org/wiki/Los_%C3%81ngeles_Azules,Origin,"Iztapalapa, Mexico City, Mexico",Iztapalapa,19.35833,-99.09306,437
+Rex Orange County,Rex Orange County,https://en.wikipedia.org/wiki/Rex_Orange_County,Origin,"Grayshott, England",Grayshott,51.11031,-0.75437,438
+ScHoolboy Q,Schoolboy Q,https://en.wikipedia.org/wiki/ScHoolboy_Q,Born,"Wiesbaden, West Germany",Wiesbaden,50.0825,8.24,439
+6LACK,6lack,https://en.wikipedia.org/wiki/6LACK,Born,"Baltimore, Maryland, U.S.",Baltimore,39.28944,-76.61528,440
+Disclosure,Disclosure (band),https://en.wikipedia.org/wiki/Disclosure_(band),Origin,"Reigate, Surrey, England",Reigate,51.237,-0.206,441
+Brytiago,Brytiago,https://en.wikipedia.org/wiki/Brytiago,Born,"Carolina, Puerto Rico","Carolina, Puerto Rico",18.40611,-65.96722,442
+Alesso,Alesso,https://en.wikipedia.org/wiki/Alesso,Born,"Stockholm, Sweden",Stockholm,59.32944,18.06861,443
+RAF Camora,RAF Camora,https://en.wikipedia.org/wiki/RAF_Camora,Born,"Vevey, Switzerland",Vevey,46.467,6.85,444
+Nelly,Nelly,https://en.wikipedia.org/wiki/Nelly,Born,"Austin, Texas, U.S.","Austin, Texas",30.26722,-97.74306,445
+Mumford & Sons,Mumford & Sons,https://en.wikipedia.org/wiki/Mumford_%26_Sons,Origin,"London, England",London,51.50722,-0.1275,446
+Kumaar,Kumaar,https://en.wikipedia.org/wiki/Kumaar,,,,,,447
+Pearl Jam,Pearl Jam,https://en.wikipedia.org/wiki/Pearl_Jam,Origin,"Seattle, Washington, U.S.",Seattle,47.60389,-122.33,448
+Zion,,,,,,,,449
+Ryan Castro,Ryan Castro,https://en.wikipedia.org/wiki/Ryan_Castro,Born,"Bello, Antioquia, Colombia","Bello, Antioquia",6.333,-75.567,450
+Nelly Furtado,Nelly Furtado,https://en.wikipedia.org/wiki/Nelly_Furtado,Born,"Victoria, British Columbia, Canada","Victoria, British Columbia",48.42833,-123.36472,451
+Wesley Safadão,Wesley Safadão,https://en.wikipedia.org/wiki/Wesley_Safad%C3%A3o,Born,"Fortaleza, Ceará, Brazil",Fortaleza,-3.7275,-38.5275,452
+Disturbed,Disturbed,https://en.wikipedia.org/wiki/Disturbed,Origin,"Chicago, Illinois, U.S.","Chicago, Illinois",41.88194,-87.62778,453
+H.E.R.,H.E.R.,https://en.wikipedia.org/wiki/H.E.R.,Born,"Vallejo, California, U.S.","Vallejo, California",38.11306,-122.23583,454
+Rita Ora,Rita Ora,https://en.wikipedia.org/wiki/Rita_Ora,Born,"Pristina, SFR Yugoslavia (now Kosovo )",Pristina,42.66667,21.16667,455
+Kevin Gates,Kevin Gates,https://en.wikipedia.org/wiki/Kevin_Gates,Origin,"Baton Rouge, Louisiana, U.S.","Baton Rouge, Louisiana",30.4475,-91.17861,456
+beabadoobee,Beabadoobee,https://en.wikipedia.org/wiki/Beabadoobee,Born,"Iloilo City, Philippines",Iloilo City,10.7,122.57,457
+Karan Aujla,Karan Aujla,https://en.wikipedia.org/wiki/Karan_Aujla,Born,"Ludhiana district, Punjab, India",Ludhiana district,30.883,75.85,458
+Céline Dion,Celine Dion,https://en.wikipedia.org/wiki/C%C3%A9line_Dion,Born,"Charlemagne, Quebec, Canada","Charlemagne, Quebec",45.717,-73.483,459
+Bryan Adams,Bryan Adams,https://en.wikipedia.org/wiki/Bryan_Adams,Born,"Kingston, Ontario, Canada","Kingston, Ontario",44.23056,-76.48111,460
+ENHYPEN,Enhypen,https://en.wikipedia.org/wiki/ENHYPEN,Origin,"Seoul, South Korea",Seoul,37.56,126.99,461
+Dominic Fike,Dominic Fike,https://en.wikipedia.org/wiki/Dominic_Fike,Born,"Naples, Florida, U.S.","Naples, Florida",26.13611,-81.79444,462
+Ana Castela,Ana Castela,https://en.wikipedia.org/wiki/Ana_Castela,Born,"Amambai, Mato Grosso do Sul, Brazil",Amambai,-23.10389,-55.22583,463
+LANY,LANY,https://en.wikipedia.org/wiki/LANY,Origin,"Nashville, Tennessee, U.S.",Nashville,36.16222,-86.77444,464
+Johnny Cash,Johnny Cash,https://en.wikipedia.org/wiki/Johnny_Cash,Born,"Kingsland, Arkansas, U.S.","Kingsland, Arkansas",33.87,-92.27917,465
+B.o.B,B.o.B,https://en.wikipedia.org/wiki/B.o.B,Born,"Winston-Salem, North Carolina, U.S.","Winston-Salem, North Carolina",36.10278,-80.26083,466
+Jason Aldean,Jason Aldean,https://en.wikipedia.org/wiki/Jason_Aldean,Born,"Macon, Georgia, U.S.","Macon, Georgia",32.83472,-83.65167,467
+Luan Santana,Luan Santana,https://en.wikipedia.org/wiki/Luan_Santana,Born,"Campo Grande, Mato Grosso do Sul, Brazil",Campo Grande,-20.48389,-54.615,468
+KHEA,Khea,https://en.wikipedia.org/wiki/Khea,Born,"Virreyes, Buenos Aires, Argentina","Virreyes, Buenos Aires",-34.45,-58.533,469
+Maiara & Maraisa,Maiara & Maraisa,https://en.wikipedia.org/wiki/Maiara_%26_Maraisa,Origin,"São José dos Quatro Marcos, Mato Grosso, Brazil",São José dos Quatro Marcos,-15.6208,-58.1758,470
+Mc IG,MC IG,https://en.wikipedia.org/wiki/MC_IG,Born,"São Paulo, Brazil",São Paulo,-23.55,-46.633,471
+Tiago PZK,Tiago PZK,https://en.wikipedia.org/wiki/Tiago_PZK,Born,"Monte Grande, Buenos Aires, Argentina",Monte Grande,-34.827194,-58.462028,472
+Tom Odell,Tom Odell,https://en.wikipedia.org/wiki/Tom_Odell,Born,"Chichester, West Sussex, England",Chichester,50.8365,-0.7792,473
+Macklemore & Ryan Lewis,Macklemore & Ryan Lewis,https://en.wikipedia.org/wiki/Macklemore_%26_Ryan_Lewis,Origin,"Seattle, Washington, U.S.",Seattle,47.60389,-122.33,474
+Thomas Rhett,Thomas Rhett,https://en.wikipedia.org/wiki/Thomas_Rhett,Born,"Valdosta, Georgia, U.S.","Valdosta, Georgia",30.84667,-83.28306,475
+MØ,MØ,https://en.wikipedia.org/wiki/M%C3%98,Born,"Ubberud, Odense, Denmark",Ubberud,55.39694,10.25583,476
+Five Finger Death Punch,Five Finger Death Punch,https://en.wikipedia.org/wiki/Five_Finger_Death_Punch,Origin,"Las Vegas, Nevada, U.S.",Las Vegas,36.16917,-115.14056,477
+Kane Brown,Kane Brown,https://en.wikipedia.org/wiki/Kane_Brown,Born,"Chattanooga, Tennessee, U.S.","Chattanooga, Tennessee",35.04583,-85.30944,478
+Laufey,Laufey (singer),https://en.wikipedia.org/wiki/Laufey_(singer),Born,"Reykjavík, Iceland",Reykjavík,64.14583,-21.9425,479
+Grupo Menos É Mais,Menos É Mais,https://en.wikipedia.org/wiki/Grupo_Menos_%C3%A9_Mais,Origin,"Gama, Federal District, Brazil","Gama, Federal District",-16.01944,-48.06694,480
+Nicki Nicole,Nicki Nicole,https://en.wikipedia.org/wiki/Nicki_Nicole,Born,"Rosario, Santa Fe, Argentina",Rosario,-32.9575,-60.63944,481
+Moneybagg Yo,Moneybagg Yo,https://en.wikipedia.org/wiki/Moneybagg_Yo,Born,"Memphis, Tennessee, U.S.","Memphis, Tennessee",35.14611,-90.05194,482
+Magenta,,,,,,,,483
+Ryan Lewis,Ryan Lewis,https://en.wikipedia.org/wiki/Ryan_Lewis,Born,"Spokane, Washington, U.S.","Spokane, Washington",47.65889,-117.425,484
+Morad,Morad (rapper),https://en.wikipedia.org/wiki/Morad_(rapper),Born,"L'Hospitalet de Llobregat, Catalonia, Spain",L'Hospitalet de Llobregat,41.35972,2.1,485
+Calum Scott,Calum Scott,https://en.wikipedia.org/wiki/Calum_Scott,Born,"Beverley, East Riding of Yorkshire, England",Beverley,53.84361,-0.43,486
+TOMORROW X TOGETHER,Tomorrow X Together,https://en.wikipedia.org/wiki/Tomorrow_X_Together,Origin,"Seoul, South Korea",Seoul,37.56,126.99,487
+Grupo Marca Registrada,Grupo Marca Registrada,https://en.wikipedia.org/wiki/Grupo_Marca_Registrada,Origin,"Culiacán, Sinaloa, Mexico",Culiacán,24.80694,-107.39389,488
+benny blanco,Benny Blanco,https://en.wikipedia.org/wiki/Benny_blanco,Born,"Reston, Virginia, U.S.","Reston, Virginia",38.95889,-77.35861,489
+JID,JID,https://en.wikipedia.org/wiki/JID,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,490
+YNW Melly,YNW Melly,https://en.wikipedia.org/wiki/YNW_Melly,Origin,"Gifford, Florida, U.S.","Gifford, Florida",27.67556,-80.42528,491
+Los Temerarios,Los Temerarios,https://en.wikipedia.org/wiki/Los_Temerarios,Origin,"Fresnillo, Zacatecas, Mexico","Fresnillo, Zacatecas",23.175,-102.8675,493
+Juan Gabriel,Juan Gabriel,https://en.wikipedia.org/wiki/Juan_Gabriel,Born,"Parácuaro, Michoacán, Mexico",Parácuaro,19.14667,-102.21944,492
+Jason Mraz,Jason Mraz,https://en.wikipedia.org/wiki/Jason_Mraz,Born,"Mechanicsville, Virginia, U.S.","Mechanicsville, Virginia",37.60389,-77.37222,494
+The Cure,The Cure,https://en.wikipedia.org/wiki/The_Cure,Origin,"Crawley, West Sussex, England",Crawley,51.10917,-0.18722,495
+The Marías,The Marías,https://en.wikipedia.org/wiki/The_Mar%C3%ADas,Origin,"Los Angeles, California, US",Los Angeles,34.05,-118.25,496
+Limp Bizkit,Limp Bizkit,https://en.wikipedia.org/wiki/Limp_Bizkit,Origin,"Jacksonville, Florida, U.S.","Jacksonville, Florida",30.32611,-81.65806,497
+Korn,Korn,https://en.wikipedia.org/wiki/Korn,Origin,"Bakersfield, California, U.S.","Bakersfield, California",35.3733,-119.0189,498
+Omar Courtz,Omar Courtz,https://en.wikipedia.org/wiki/Omar_Courtz,Born,"Carolina, Puerto Rico","Carolina, Puerto Rico",18.40611,-65.96722,499
